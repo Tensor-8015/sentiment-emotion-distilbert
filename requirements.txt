@@ -1,0 +1,12 @@
+transformers
+datasets
+accelerate
+torch
+tensorflow
+scikit-learn
+shap
+gradio
+pandas
+numpy
+matplotlib
+seaborn
